@@ -211,7 +211,6 @@ export default function GiftClient({ data }: Props) {
               <div className="passcode-input-container">
                 <input
                   type="password"
-                  inputMode="numeric"
                   placeholder="Enter Password"
                   value={passcodeInput}
                   onChange={(e) => setPasscodeInput(e.target.value)}
